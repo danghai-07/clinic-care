@@ -1,0 +1,15 @@
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\bin\Debug\net8.0\ClinicCare.Application.deps.json
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\bin\Debug\net8.0\ClinicCare.Application.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\bin\Debug\net8.0\ClinicCare.Application.pdb
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.AssemblyInfoInputs.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.AssemblyInfo.cs
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.csproj.CoreCompileInputs.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\refint\ClinicCare.Application.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.pdb
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ref\ClinicCare.Application.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\bin\Debug\net8.0\ClinicCare.Infrastructure.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\bin\Debug\net8.0\ClinicCare.Infrastructure.pdb
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCare.Application.csproj.AssemblyReference.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Application\obj\Debug\net8.0\ClinicCa.71C1186A.Up2Date

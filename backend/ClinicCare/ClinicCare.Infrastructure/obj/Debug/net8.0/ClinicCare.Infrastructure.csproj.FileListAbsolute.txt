@@ -1,0 +1,14 @@
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\bin\Debug\net8.0\ClinicCare.Infrastructure.deps.json
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\bin\Debug\net8.0\ClinicCare.Infrastructure.runtimeconfig.json
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\bin\Debug\net8.0\ClinicCare.Infrastructure.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\bin\Debug\net8.0\ClinicCare.Infrastructure.pdb
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.csproj.AssemblyReference.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.AssemblyInfoInputs.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.AssemblyInfo.cs
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.csproj.CoreCompileInputs.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\refint\ClinicCare.Infrastructure.dll
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.pdb
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ClinicCare.Infrastructure.genruntimeconfig.cache
+D:\FPTU\PersonalProject\ClinicManagementSystem\backend\ClinicCare\ClinicCare.Infrastructure\obj\Debug\net8.0\ref\ClinicCare.Infrastructure.dll

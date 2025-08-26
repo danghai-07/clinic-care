@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7736C3-9B60-4141-BADA-5B97AC0210D7}|ClinicCare.API\\ClinicCare.API.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7736C3-9B60-4141-BADA-5B97AC0210D7}|ClinicCare.API\\ClinicCare.API.csproj|solutionrelative:cliniccare.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7736C3-9B60-4141-BADA-5B97AC0210D7}|ClinicCare.API\\ClinicCare.API.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC7736C3-9B60-4141-BADA-5B97AC0210D7}|ClinicCare.API\\ClinicCare.API.csproj|solutionrelative:cliniccare.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\clinicdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\clinicdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\scheduling\\doctorschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\scheduling\\doctorschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\scheduling\\doctoravailableslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\scheduling\\doctoravailableslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\ops\\scheduledjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\ops\\scheduledjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\ops\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\ops\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\core\\specialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\core\\specialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\linking\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\linking\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\ops\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\ops\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\payments\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\payments\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\users\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\users\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|d:\\fptu\\personalproject\\clinicmanagementsystem\\backend\\cliniccare\\cliniccare.infrastructure\\entities\\users\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8080AAA4-7615-4277-92AD-52DF5ACA32F2}|ClinicCare.Infrastructure\\ClinicCare.Infrastructure.csproj|solutionrelative:cliniccare.infrastructure\\entities\\users\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClinicDbContextFactory.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\ClinicDbContextFactory.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\ClinicDbContextFactory.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\ClinicDbContextFactory.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\ClinicDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:50:04.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.API\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicCare.API\\Program.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.API\\Program.cs",
+              "RelativeToolTip": "ClinicCare.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:31:55.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicCare.API\\appsettings.json",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.API\\appsettings.json",
+              "RelativeToolTip": "ClinicCare.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T21:29:16.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClinicDbContext.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Data\\ClinicDbContext.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Data\\ClinicDbContext.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Data\\ClinicDbContext.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Data\\ClinicDbContext.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAYwKMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:08:17.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\MedicalRecord.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\MedicalRecord.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\MedicalRecord.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:02:04.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Doctor.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\Doctor.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Doctor.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\Doctor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T20:58:36.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Appointment.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\Appointment.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Appointment.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\Appointment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA2wBwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:01:29.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Ops\\AuditLog.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Ops\\AuditLog.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Ops\\AuditLog.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Ops\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:05:07.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ScheduledJob.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Ops\\ScheduledJob.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Ops\\ScheduledJob.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Ops\\ScheduledJob.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Ops\\ScheduledJob.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:05:26.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorAvailableSlot.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorAvailableSlot.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorAvailableSlot.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorAvailableSlot.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorAvailableSlot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:03:02.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoctorSchedule.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorSchedule.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorSchedule.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorSchedule.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Scheduling\\DoctorSchedule.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:03:52.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Feedback.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\Feedback.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Feedback.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\Feedback.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:02:26.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Patient.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\Patient.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Patient.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:00:33.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Service.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\Service.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Service.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:00:57.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Specialization.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Specialization.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Core\\Specialization.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Core\\Specialization.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Core\\Specialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T20:58:24.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Linking\\DoctorService.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Linking\\DoctorService.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Linking\\DoctorService.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Linking\\DoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:05:44.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Ops\\Notification.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Ops\\Notification.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Ops\\Notification.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Ops\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:04:40.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Users\\User.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Users\\User.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Users\\User.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Users\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T20:56:06.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Payments\\Payment.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Payments\\Payment.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Payments\\Payment.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Payments\\Payment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:04:15.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Users\\UserRole.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Users\\UserRole.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Users\\UserRole.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Users\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T20:57:46.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Users\\Role.cs",
+              "RelativeDocumentMoniker": "ClinicCare.Infrastructure\\Entities\\Users\\Role.cs",
+              "ToolTip": "D:\\FPTU\\PersonalProject\\ClinicManagementSystem\\backend\\ClinicCare\\ClinicCare.Infrastructure\\Entities\\Users\\Role.cs",
+              "RelativeToolTip": "ClinicCare.Infrastructure\\Entities\\Users\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T20:57:20.535Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
